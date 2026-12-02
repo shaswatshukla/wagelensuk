@@ -22,7 +22,7 @@
     "vitest": "^3.2.0"
   },
   "dependencies": {
-    "pdfjs-dist": "^6.4.299",
+    "pdfjs-dist": "^6.5.438",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
   "packageManager": "pnpm@11.25.0"
